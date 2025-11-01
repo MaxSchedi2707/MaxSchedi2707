@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋 i am Max Schedlberger!
+  Phyton-Developer(13 Years old).
 
-<!--
-**MaxSchedi2707/MaxSchedi2707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My Hard Skills:
+- Phyton, Algorithm, Pygame, OOP
+- Telegram, Chatbot
+- Roblox
+- Flask, Website
+- SQLite Basics
+- Tenserflow
+- KI Project
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects:
+  - [ki-project]
+  - [phytonProjectmax]
+  - [phytonProjectmax2]
+
+
+
+Contacts: 
